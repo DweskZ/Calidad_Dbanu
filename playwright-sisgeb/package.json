@@ -1,0 +1,15 @@
+{
+  "name": "playwright-sisgeb",
+  "private": true,
+  "scripts": {
+    "install:browsers": "playwright install chromium",
+    "evidencias": "playwright install chromium && playwright test evidencias-tres-roles.spec.ts",
+    "evidencias:only": "playwright test evidencias-tres-roles.spec.ts",
+    "actualizar-doc": "cd .. && ../.venv_pdf/bin/python actualizar_practica_docx.py || python3 actualizar_practica_docx.py",
+    "evidencias:completo": "npm run evidencias && npm run actualizar-doc"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^25.7.0"
+  }
+}
